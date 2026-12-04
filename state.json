@@ -1735,6 +1735,7 @@
     "FQMEtarjFV0",
     "FRMJtYY4fnE",
     "FTsB4JM-gn4",
+    "FVy8LIGGFNI",
     "FWSopSp-IZ8",
     "FWkN21lWJcc",
     "FXA2-SZIjKc",
@@ -1937,6 +1938,7 @@
     "HKSmR-Scz8M",
     "HKVbRMY5Kzw",
     "HKfr6Pr4rk0",
+    "HKpxgNl4aNY",
     "HLqjkHj_UlY",
     "HM3mKx8LLZM",
     "HMyqHIm7H4Q",
@@ -2370,6 +2372,7 @@
     "LVPozJSJHto",
     "LXzeJoLmm5w",
     "LYmP_q4FA08",
+    "L_BqLPNvwDA",
     "L_RuaZMLvEg",
     "L_sUg874pqg",
     "La0MNYTAJbc",
@@ -3657,6 +3660,7 @@
     "Y3eMPVg1WEg",
     "Y595d9K0T9E",
     "Y5KRvBmEeWI",
+    "Y5PWC5HKRGg",
     "Y5a4Xwdx1F8",
     "Y5jXqrhQmp0",
     "Y6FklKkF72Q",
@@ -4580,6 +4584,7 @@
     "fpoZoIIg04g",
     "fqALEuv4o24",
     "fqkkLHxgaic",
+    "fqpW8ZrB5QY",
     "frZcu4x_tKs",
     "fsPLhXzlAo4",
     "fsUHgqtU1G4",
@@ -6511,6 +6516,7 @@
     "yDRRUCION9s",
     "yDr4oCOqwvM",
     "yDyMABgqrSU",
+    "yER8xVM5ibg",
     "yF4vQMhMCMo",
     "yFyDpPKglkk",
     "yGtYWu9sOU8",
@@ -6682,7 +6688,7 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-20T00:53:11.170292+00:00",
-      "last_reinforced_at": "2026-12-03T12:32:41.010438+00:00",
+      "last_reinforced_at": "2026-12-04T08:08:04.004042+00:00",
       "next_retry_at": "2026-12-04T12:32:41.010438+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
@@ -6693,9 +6699,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T20:13:35.151346+00:00",
-      "last_reinforced_at": "2026-12-03T12:32:41.010438+00:00",
+      "last_reinforced_at": "2026-12-04T08:08:04.004042+00:00",
       "uploads_playlist_id": "UUZN36ExAXDgUqveVmCqm5Ig",
-      "last_checked_at": "2026-12-03T12:32:41.010438+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UCCpCyl6gZLBhGmat_f5bvjQ",
@@ -6704,9 +6710,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T22:55:11.020113+00:00",
-      "last_reinforced_at": "2026-12-03T12:32:41.010438+00:00",
+      "last_reinforced_at": "2026-12-04T08:08:04.004042+00:00",
       "uploads_playlist_id": "UUCpCyl6gZLBhGmat_f5bvjQ",
-      "last_checked_at": "2026-12-03T12:32:41.010438+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UCdK0-KLJ2BUqN4YtzhpaVOw",
@@ -6750,7 +6756,7 @@
       "added_at": "2026-10-10T23:40:39.508990+00:00",
       "last_reinforced_at": "2026-10-11T02:09:47.512756+00:00",
       "uploads_playlist_id": "UUMCxXgbueha0TTnytWM4qcQ",
-      "last_checked_at": "2026-11-26T14:23:54.759696+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UCtJ_jBmRlgVorUlFTSzr6JQ",
@@ -6806,9 +6812,9 @@
       "reason": "explicit Hebron band evidence; explicit Hebron performance identity",
       "confidence": "confirmed",
       "added_at": "2026-10-24T09:43:18.081264+00:00",
-      "last_reinforced_at": "2026-12-03T12:32:41.010438+00:00",
+      "last_reinforced_at": "2026-12-04T08:08:04.004042+00:00",
       "uploads_playlist_id": "UU1hGFtywncJWNP_y9doxAEg",
-      "last_checked_at": "2026-12-03T12:32:41.010438+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UC03JmGOquocVf62eycek-zA",
@@ -6887,7 +6893,7 @@
       "added_at": "2026-11-01T08:06:02.189136+00:00",
       "last_reinforced_at": "2026-11-01T15:01:43.519322+00:00",
       "uploads_playlist_id": "UU4yvN_3gk4xSzV4vW-9xy4A",
-      "last_checked_at": "2026-11-26T14:23:54.759696+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UCS2mWaQGEEdkPSMQ72FK4bQ",
@@ -6998,7 +7004,7 @@
       "added_at": "2026-11-11T01:22:23.796497+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "last_checked_at": "2026-11-20T13:07:41.698615+00:00",
-      "next_retry_at": "2026-12-02T11:54:25.775954+00:00",
+      "next_retry_at": "2026-12-05T08:08:04.004042+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -7032,7 +7038,7 @@
       "added_at": "2026-11-11T01:22:23.796497+00:00",
       "last_reinforced_at": "2026-11-11T01:22:23.796497+00:00",
       "uploads_playlist_id": "UUzsZxqRvExIHtNY6qX321rA",
-      "last_checked_at": "2026-11-25T22:45:31.809722+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
     },
     {
       "channel_id": "UCVJCb6jVHLptU20CujF-UmQ",
@@ -7329,7 +7335,7 @@
       "added_at": "2026-11-14T01:37:30.259205+00:00",
       "last_reinforced_at": "2026-11-14T01:37:30.259205+00:00",
       "last_checked_at": "2026-11-21T09:45:09.617862+00:00",
-      "next_retry_at": "2026-12-02T11:54:25.775954+00:00",
+      "next_retry_at": "2026-12-05T08:08:04.004042+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
     {
@@ -7451,21 +7457,30 @@
       "added_at": "2026-11-25T22:45:31.809722+00:00",
       "last_reinforced_at": "2026-11-25T22:45:31.809722+00:00",
       "uploads_playlist_id": "UU4sylliV7jSvcjeDB_LF-ww",
-      "last_checked_at": "2026-11-26T04:30:39.947432+00:00"
+      "last_checked_at": "2026-12-04T08:08:04.004042+00:00"
+    },
+    {
+      "channel_id": "UCkpmE_ZuAXp2tN5zMhF3nlw",
+      "channel_title": "TX Marching Band Dad",
+      "source_video_id": "Y5PWC5HKRGg",
+      "reason": "explicit Hebron band evidence; explicit Hebron performance identity",
+      "confidence": "candidate",
+      "added_at": "2026-12-04T08:08:04.004042+00:00",
+      "last_reinforced_at": "2026-12-04T08:08:04.004042+00:00"
     }
   ],
-  "query_cursor": 92,
+  "query_cursor": 93,
   "daily_search_ledger": {
-    "2026-11-26": 9,
     "2026-11-27": 9,
     "2026-11-28": 9,
     "2026-11-29": 9,
     "2026-11-30": 6,
     "2026-12-01": 3,
     "2026-12-02": 3,
-    "2026-12-03": 3
+    "2026-12-03": 3,
+    "2026-12-04": 2
   },
-  "last_run": "2026-12-03T12:32:41.010438+00:00",
-  "run_count": 2104,
+  "last_run": "2026-12-04T08:08:04.004042+00:00",
+  "run_count": 2105,
   "channel_cleanup_v1": true
 }
