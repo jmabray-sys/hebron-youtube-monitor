@@ -24,7 +24,7 @@
       "public_name": "steven smith",
       "confidence": "confirmed",
       "source_video_id": "nPIlu4dpq-c",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00",
       "notes": null,
       "watch_all_public_uploads_of_any_band": true,
       "new_upload_ids": []
@@ -36,7 +36,7 @@
       "public_name": "La'ZenTakigawa",
       "confidence": "confirmed",
       "source_video_id": "p7zK4spKw0o",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00",
       "notes": null,
       "watch_all_public_uploads_of_any_band": true,
       "new_upload_ids": []
@@ -152,7 +152,7 @@
       "public_name": "Amazing grace of God",
       "confidence": "confirmed",
       "source_video_id": "rFIiqOiIR4w",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00",
       "notes": "User confirmed Hebron performance footage 2026-10-24 from Oct 23 football game; channel belongs in confirmed-uploader monitoring; individual future uploads require separate review.",
       "watch_all_public_uploads_of_any_band": true,
       "new_upload_ids": []
@@ -234,7 +234,7 @@
       "watch_all_public_uploads_of_any_band": true,
       "new_upload_ids": [],
       "last_checked_at": "2026-11-09T05:59:15.469355+00:00",
-      "next_retry_at": "2026-12-15T04:49:31.875722+00:00",
+      "next_retry_at": "2026-12-16T15:47:27.586230+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -280,7 +280,7 @@
       "public_name": "Nayo H.",
       "confidence": "event_candidate",
       "source_video_id": "iBWaxiEcQ-Y",
-      "last_checked_at": "2026-12-05T04:44:01.611317+00:00",
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00",
       "notes": "Added from GitHub state.json channel record (2026-11-02). Source was described as UIL Area marching footage; no independently verified Hebron show content or uploader relationship. TXBands publicly attributes 2024 John Paul Stevens UIL Area H footage to Nayo H. Account ID association comes from GitHub state; direct channel inventory inaccessible.",
       "watch_all_public_uploads_of_any_band": true,
       "new_upload_ids": []
