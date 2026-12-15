@@ -5841,6 +5841,7 @@
     "ntUBeKL0pTk",
     "nv7JpX8JyDE",
     "nvEh4GfB9lQ",
+    "nxPA9FfTb6w",
     "nxsimETpWW4",
     "nyjrW1bBIWc",
     "nyr5wJ6BPPQ",
@@ -7169,7 +7170,7 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-20T00:53:11.170292+00:00",
-      "last_reinforced_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_reinforced_at": "2026-12-15T15:47:27.586230+00:00",
       "next_retry_at": "2026-12-15T21:45:08.898842+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
@@ -7180,9 +7181,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T20:13:35.151346+00:00",
-      "last_reinforced_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_reinforced_at": "2026-12-15T15:47:27.586230+00:00",
       "uploads_playlist_id": "UUZN36ExAXDgUqveVmCqm5Ig",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UCCpCyl6gZLBhGmat_f5bvjQ",
@@ -7191,9 +7192,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T22:55:11.020113+00:00",
-      "last_reinforced_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_reinforced_at": "2026-12-15T15:47:27.586230+00:00",
       "uploads_playlist_id": "UUCpCyl6gZLBhGmat_f5bvjQ",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UCdK0-KLJ2BUqN4YtzhpaVOw",
@@ -7293,9 +7294,9 @@
       "reason": "explicit Hebron band evidence; explicit Hebron performance identity",
       "confidence": "confirmed",
       "added_at": "2026-10-24T09:43:18.081264+00:00",
-      "last_reinforced_at": "2026-12-14T21:45:08.898842+00:00",
+      "last_reinforced_at": "2026-12-15T15:47:27.586230+00:00",
       "uploads_playlist_id": "UU1hGFtywncJWNP_y9doxAEg",
-      "last_checked_at": "2026-12-14T21:45:08.898842+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UC03JmGOquocVf62eycek-zA",
@@ -7340,7 +7341,7 @@
       "added_at": "2026-10-27T23:11:53.224846+00:00",
       "last_reinforced_at": "2026-11-08T16:16:50.320932+00:00",
       "last_checked_at": "2026-11-09T05:59:15.469355+00:00",
-      "next_retry_at": "2026-12-15T04:49:31.875722+00:00",
+      "next_retry_at": "2026-12-16T15:47:27.586230+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -7385,7 +7386,7 @@
       "added_at": "2026-11-02T09:46:40.342951+00:00",
       "last_reinforced_at": "2026-11-02T09:46:40.342951+00:00",
       "uploads_playlist_id": "UUS2mWaQGEEdkPSMQ72FK4bQ",
-      "last_checked_at": "2026-12-05T04:44:01.611317+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UC2UsjoE_AYpe3rm0cc5qP0A",
@@ -7485,7 +7486,7 @@
       "added_at": "2026-11-11T01:22:23.796497+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "last_checked_at": "2026-11-20T13:07:41.698615+00:00",
-      "next_retry_at": "2026-12-15T04:49:31.875722+00:00",
+      "next_retry_at": "2026-12-16T15:47:27.586230+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -7541,7 +7542,7 @@
       "added_at": "2026-11-11T08:00:39.839971+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "uploads_playlist_id": "UUgMlfrSOasvX2TfuDtJ7n4w",
-      "last_checked_at": "2026-12-05T04:44:01.611317+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UCRyxkEhNLxAXHG0RNz0QHKg",
@@ -7816,7 +7817,7 @@
       "added_at": "2026-11-14T01:37:30.259205+00:00",
       "last_reinforced_at": "2026-11-14T01:37:30.259205+00:00",
       "last_checked_at": "2026-11-21T09:45:09.617862+00:00",
-      "next_retry_at": "2026-12-15T04:49:31.875722+00:00",
+      "next_retry_at": "2026-12-16T15:47:27.586230+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
     {
@@ -7861,7 +7862,7 @@
       "added_at": "2026-11-15T02:56:40.258590+00:00",
       "last_reinforced_at": "2026-11-15T02:56:40.258590+00:00",
       "uploads_playlist_id": "UUSH9yEZub8MgsnWlMaiToiQ",
-      "last_checked_at": "2026-12-05T04:44:01.611317+00:00"
+      "last_checked_at": "2026-12-15T15:47:27.586230+00:00"
     },
     {
       "channel_id": "UC09aJTX_eoYXf3cVqdhxezQ",
@@ -7963,18 +7964,18 @@
       "last_checked_at": "2026-12-13T13:51:43.777711+00:00"
     }
   ],
-  "query_cursor": 44,
+  "query_cursor": 46,
   "daily_search_ledger": {
-    "2026-12-07": 6,
     "2026-12-08": 9,
     "2026-12-09": 3,
     "2026-12-10": 6,
     "2026-12-11": 3,
     "2026-12-12": 6,
     "2026-12-13": 6,
-    "2026-12-14": 3
+    "2026-12-14": 3,
+    "2026-12-15": 3
   },
-  "last_run": "2026-12-14T21:45:08.898842+00:00",
-  "run_count": 2128,
+  "last_run": "2026-12-15T15:47:27.586230+00:00",
+  "run_count": 2129,
   "channel_cleanup_v1": true
 }
