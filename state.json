@@ -5202,6 +5202,7 @@
     "cwEG56FWUOM",
     "cwPEB3XLwtU",
     "cwoS2vyvZ44",
+    "cxPLJmaR4b8",
     "cxWP0fGjwNg",
     "cxlsqqh4cbQ",
     "cyM14a9TvFw",
@@ -5827,6 +5828,7 @@
     "hU9JaYE4cEc",
     "hUAAiUCUHMk",
     "hUIyfjL0BQw",
+    "hUst-aCH5-g",
     "hVVJ621vaUY",
     "hWKqyCMOb2k",
     "hWU27LjzRxA",
@@ -7821,6 +7823,7 @@
     "w_45zZ0xkgU",
     "wbgH5ix5L0U",
     "wdFsY5-19g0",
+    "wdNIGKw76pk",
     "wdciEJ9cQ5U",
     "weRXoW0g2dc",
     "wf-8M2fVrF8",
@@ -8235,7 +8238,7 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-20T00:53:11.170292+00:00",
-      "last_reinforced_at": "2027-01-02T07:03:06.397646+00:00",
+      "last_reinforced_at": "2027-01-02T14:24:35.819588+00:00",
       "next_retry_at": "2027-01-03T07:03:06.397646+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
@@ -8246,9 +8249,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T20:13:35.151346+00:00",
-      "last_reinforced_at": "2027-01-02T07:03:06.397646+00:00",
+      "last_reinforced_at": "2027-01-02T14:24:35.819588+00:00",
       "uploads_playlist_id": "UUZN36ExAXDgUqveVmCqm5Ig",
-      "last_checked_at": "2027-01-02T07:03:06.397646+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UCCpCyl6gZLBhGmat_f5bvjQ",
@@ -8257,9 +8260,9 @@
       "reason": "uploader of confirmed Hebron video",
       "confidence": "confirmed",
       "added_at": "2026-09-27T22:55:11.020113+00:00",
-      "last_reinforced_at": "2027-01-02T07:03:06.397646+00:00",
+      "last_reinforced_at": "2027-01-02T14:24:35.819588+00:00",
       "uploads_playlist_id": "UUCpCyl6gZLBhGmat_f5bvjQ",
-      "last_checked_at": "2027-01-02T07:03:06.397646+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UCdK0-KLJ2BUqN4YtzhpaVOw",
@@ -8359,9 +8362,9 @@
       "reason": "explicit Hebron band evidence; explicit Hebron performance identity",
       "confidence": "confirmed",
       "added_at": "2026-10-24T09:43:18.081264+00:00",
-      "last_reinforced_at": "2027-01-02T07:03:06.397646+00:00",
+      "last_reinforced_at": "2027-01-02T14:24:35.819588+00:00",
       "uploads_playlist_id": "UU1hGFtywncJWNP_y9doxAEg",
-      "last_checked_at": "2027-01-02T07:03:06.397646+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UC03JmGOquocVf62eycek-zA",
@@ -8429,7 +8432,7 @@
       "added_at": "2026-10-31T15:47:57.363700+00:00",
       "last_reinforced_at": "2026-10-31T15:47:57.363700+00:00",
       "last_checked_at": "2026-12-19T12:57:28.382212+00:00",
-      "next_retry_at": "2027-01-02T11:28:53.830525+00:00",
+      "next_retry_at": "2027-01-03T14:24:35.819588+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -8552,7 +8555,7 @@
       "added_at": "2026-11-11T01:22:23.796497+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "last_checked_at": "2026-11-20T13:07:41.698615+00:00",
-      "next_retry_at": "2027-01-02T11:28:53.830525+00:00",
+      "next_retry_at": "2027-01-03T14:24:35.819588+00:00",
       "last_channel_error": "Uploads playlist unavailable"
     },
     {
@@ -8575,7 +8578,7 @@
       "added_at": "2026-11-11T01:22:23.796497+00:00",
       "last_reinforced_at": "2026-11-11T01:22:23.796497+00:00",
       "uploads_playlist_id": "UUqYdsJI48__R-fTO0U8ti2Q",
-      "last_checked_at": "2026-12-28T11:00:00.953860+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UCzsZxqRvExIHtNY6qX321rA",
@@ -8597,7 +8600,7 @@
       "added_at": "2026-11-11T08:00:39.839971+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "uploads_playlist_id": "UUVJCb6jVHLptU20CujF-UmQ",
-      "last_checked_at": "2026-12-29T03:54:35.032209+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UCgMlfrSOasvX2TfuDtJ7n4w",
@@ -8630,7 +8633,7 @@
       "added_at": "2026-11-11T08:00:39.839971+00:00",
       "last_reinforced_at": "2026-11-11T08:00:39.839971+00:00",
       "uploads_playlist_id": "UUbM35bsqldfDpbdFaj9N4Zg",
-      "last_checked_at": "2026-12-29T03:54:35.032209+00:00"
+      "last_checked_at": "2027-01-02T14:24:35.819588+00:00"
     },
     {
       "channel_id": "UCv3Enuxh8Iya1Z9uiy6l34w",
@@ -8883,7 +8886,7 @@
       "added_at": "2026-11-14T01:37:30.259205+00:00",
       "last_reinforced_at": "2026-11-14T01:37:30.259205+00:00",
       "last_checked_at": "2026-11-21T09:45:09.617862+00:00",
-      "next_retry_at": "2027-01-02T11:28:53.830525+00:00",
+      "next_retry_at": "2027-01-03T14:24:35.819588+00:00",
       "last_channel_error": "Uploads playlist returned HTTP 404"
     },
     {
@@ -9050,20 +9053,29 @@
       "last_reinforced_at": "2026-12-21T23:15:14.334929+00:00",
       "uploads_playlist_id": "UUxD-kr8tubH794Odqj3sZWA",
       "last_checked_at": "2026-12-29T11:59:44.266166+00:00"
+    },
+    {
+      "channel_id": "UCd3RrSzKAtoPHvj6Yz-LjMg",
+      "channel_title": "meow",
+      "source_video_id": "wdNIGKw76pk",
+      "reason": "explicit Hebron band evidence; explicit Hebron performance identity",
+      "confidence": "candidate",
+      "added_at": "2027-01-02T14:24:35.819588+00:00",
+      "last_reinforced_at": "2027-01-02T14:24:35.819588+00:00"
     }
   ],
-  "query_cursor": 0,
+  "query_cursor": 2,
   "daily_search_ledger": {
-    "2026-12-25": 12,
     "2026-12-26": 15,
     "2026-12-27": 12,
     "2026-12-28": 9,
     "2026-12-29": 12,
     "2026-12-30": 9,
     "2026-12-31": 12,
-    "2027-01-01": 12
+    "2027-01-01": 12,
+    "2027-01-02": 3
   },
-  "last_run": "2027-01-02T07:03:06.397646+00:00",
-  "run_count": 2201,
+  "last_run": "2027-01-02T14:24:35.819588+00:00",
+  "run_count": 2202,
   "channel_cleanup_v1": true
 }
